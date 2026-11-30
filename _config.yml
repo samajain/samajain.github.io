@@ -60,7 +60,7 @@ plugins:
 
 author:
   name   : "Samarth Jain"
-  avatar : "/assets/images/bio_photo.jpg"
+  avatar : "/assets/images/bio_photo_cropped.jpg"
   bio    : "Staff Software Engineer &#124; 12+ Years Building Distributed Systems & Scalable Backend Architecture"
   links:
     - label: "Linkedin"

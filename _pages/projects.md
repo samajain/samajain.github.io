@@ -1,4 +1,5 @@
 ---
+published: false  # hidden until real content is added
 title: "Projects & Impact"
 permalink: /projects/
 author_profile: true

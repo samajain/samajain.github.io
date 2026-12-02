@@ -1,9 +1,5 @@
 main:
   - title: "Writing"
     url: /posts/
-  - title: "Projects"
-    url: /projects/
   - title: "About"
     url: /about/
-  - title: "Résumé"
-    url: /resume/

@@ -1,4 +1,5 @@
 ---
+published: false  # hidden until real content is added
 title: "Résumé"
 permalink: /resume/
 author_profile: true

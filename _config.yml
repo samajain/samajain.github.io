@@ -14,7 +14,9 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Engineering at Scale
+title: "Samarth Jain · Engineering at Scale"
+url: "https://www.samarthjain.dev"
+baseurl: ""
 email: samarth29@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Deep dives into distributed systems, backend architecture, and the engineering trade-offs behind building software at scale.
@@ -28,7 +30,7 @@ repository: samajain/samajain.github.io
 markdown: kramdown
 remote_theme: "mmistakes/minimal-mistakes@4.24.0"
 # Outputting
-permalink: /:categories/:title/
+permalink: /:year/:title/
 paginate: 5 # amount of posts to show
 paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
@@ -37,6 +39,9 @@ include:
   - _pages
 exclude:
   - vendor
+  - README.md
+  - Gemfile
+  - Gemfile.lock
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
 # to override the default setting.
@@ -57,11 +62,13 @@ plugins:
   - jekyll-feed
   - jemoji
   - jekyll-include-cache
+  - jekyll-redirect-from
+  - jekyll-seo-tag
 
 author:
   name   : "Samarth Jain"
   avatar : "/assets/images/bio_photo_cropped.jpg"
-  bio    : "Staff Software Engineer &#124; 12+ Years Building Distributed Systems & Scalable Backend Architecture"
+  bio    : "Staff Software Engineer · 12+ Years Building Distributed Systems & Scalable Backend Architecture"
   links:
     - label: "Linkedin"
       icon: "fab fa-fw fa-linkedin"
@@ -69,10 +76,9 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/samajain"
-    - label: "Instagram"
-
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/indiantedybear"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:samarth29@gmail.com"
 
 footer:
   links:
@@ -82,11 +88,16 @@ footer:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/samajain"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/indiantedybear"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:samarth29@gmail.com"
 
 defaults:
+  # Social preview card (og:image) for every page; a post can override with its own `image:`
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-default.png
   # _posts
   - scope:
       path: ""

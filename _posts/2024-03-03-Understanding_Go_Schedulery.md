@@ -1,12 +1,22 @@
 ---
 title: "Understanding Go Scheduler"
 date: 2024-03-03T22:00:00-04:00
+slug: understanding-the-go-scheduler
+excerpt: "What happens after `go f()`: the G-M-P model, run queues, work stealing, blocking syscalls, preemption, GOMAXPROCS, and how to observe it all with runtime tracing."
 categories:
-  - blog
+  - go
 tags:
-  - Concurrency
-  - Go
+  - go
+  - concurrency
+  - runtime
+featured: true
+series: go-concurrency
+series_part: 2
+redirect_from:
+  - /blog/Understanding_Go_Schedulery/
 ---
+
+{% include series.html %}
 
 Launching a goroutine in Go is simple:
 

@@ -1,12 +1,20 @@
 ---
 title: "Concurrency in Go: Beyond Goroutines and Channels"
 date: 2024-02-05T10:00:00-04:00
+slug: go-concurrency-beyond-goroutines-and-channels
+excerpt: "Goroutines and channels are only the start. Concurrency vs parallelism, the scheduler, channels vs shared memory and the memory model: what it takes to build concurrent Go services that hold up in production."
 categories:
-  - blog
+  - go
 tags:
-  - Concurrency
-  - Go
+  - go
+  - concurrency
+series: go-concurrency
+series_part: 1
+redirect_from:
+  - /blog/Concurrency_In_Go_Beyond_Goroutines_And_Channels/
 ---
+
+{% include series.html %}
 
 *Go makes concurrency accessible. Building concurrent systems that remain predictable and efficient under production workloads requires a deeper understanding of the runtime and synchronization model.*
 

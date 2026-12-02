@@ -1,13 +1,17 @@
 ---
 title: "Two Phase Commit Protocol"
 date: 2023-11-15T10:00:00-04:00
+slug: two-phase-commit
+excerpt: "How 2PC coordinates atomic commits across nodes, a working Go implementation, the failure modes that make it a blocking protocol, and when it is the right tool."
 categories:
-  - blog
+  - distributed-systems
 tags:
-  - Two Phase Commit
-  - Distributed Transactions
-  - Consensus
-  - Go
+  - two-phase-commit
+  - distributed-transactions
+  - consensus
+  - go
+redirect_from:
+  - /blog/Two_Phase_Commit/
 ---
 
 Two Phase Commit (2PC) is a distributed atomic commitment protocol used to coordinate transactions across multiple nodes. It ensures that all participants in a distributed transaction either commit or abort together — maintaining atomicity even when failures occur.

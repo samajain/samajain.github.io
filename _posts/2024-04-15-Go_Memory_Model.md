@@ -1,12 +1,21 @@
 ---
 title: "The Go Memory Model"
 date: 2024-04-15T15:00:00-04:00
+slug: the-go-memory-model
+excerpt: "How one goroutine's writes become visible to another: happens-before, mutexes vs channels, atomics, safe publication, and catching data races in practice."
 categories:
-  - blog
+  - go
 tags:
-  - Concurrency
-  - Go
+  - go
+  - concurrency
+  - memory-model
+series: go-concurrency
+series_part: 4
+redirect_from:
+  - /blog/Go_Memory_Model/
 ---
+
+{% include series.html %}
 
 Concurrent programming introduces a problem that isn't always obvious when reading code: **how does one goroutine know that another goroutine's changes are visible?**
 

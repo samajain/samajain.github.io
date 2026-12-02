@@ -1,12 +1,21 @@
 ---
 title: "Designing Concurrent Rate Limiters in Go"
 date: 2024-04-19T08:00:00-04:00
+slug: concurrent-rate-limiters-in-go
+excerpt: "Token buckets in Go, HTTP middleware, per-client and per-tenant limits, and why production systems eventually need a distributed limiter backed by Redis."
 categories:
-  - blog
+  - go
 tags:
-  - Concurrency
-  - Go
+  - go
+  - concurrency
+  - rate-limiting
+  - redis
+featured: true
+series: go-concurrency
+series_part: 5
 ---
+
+{% include series.html %}
 
 Every backend service has a finite capacity.
 

@@ -1,12 +1,22 @@
 ---
 title: "Building High-Throughput Worker Pools in Go"
 date: 2024-03-13T22:00:00-04:00
+slug: high-throughput-worker-pools-in-go
+excerpt: "Bounding concurrency with worker pools: bounded queues and backpressure, cancellation, error handling, graceful shutdown, and sizing the pool."
 categories:
-  - blog
+  - go
 tags:
-  - Concurrency
-  - Go
+  - go
+  - concurrency
+  - performance
+featured: true
+series: go-concurrency
+series_part: 3
+redirect_from:
+  - /blog/Building_high_throughput_worker_pool/
 ---
+
+{% include series.html %}
 
 Goroutines make concurrency in Go remarkably accessible. Creating thousands of goroutines is relatively inexpensive, and the Go scheduler does a good job of managing their execution.
 

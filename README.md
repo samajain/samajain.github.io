@@ -1,27 +1,27 @@
-# Minimal Mistakes remote theme starter
+# samarthjain.dev
 
-Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+Source for [www.samarthjain.dev](https://www.samarthjain.dev): the portfolio and engineering blog of Samarth Jain, Staff Software Engineer. It covers distributed systems, backend architecture and Go concurrency.
 
-Contains basic configuration to get you a site with:
+Built with Jekyll and the [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) theme. Deployed to GitHub Pages by `.github/workflows/pages.yml`.
 
-- Sample posts.
-- Sample top navigation.
-- Sample author sidebar with social links.
-- Sample footer links.
-- Paginated home page.
-- Archive pages for posts grouped by year, category, and tag.
-- Sample about page.
-- Sample 404 page.
-- Site wide search.
+## Local development
 
-Replace sample content with your own and [configure as necessary](https://mmistakes.github.io/minimal-mistakes/docs/configuration/).
+```sh
+bundle install
+bundle exec jekyll serve
+```
 
----
+## Writing a post
 
-## Troubleshooting
+Create `_posts/YYYY-MM-DD-some-title.md`. The hyphen after the date is required, or Jekyll skips the file. Front matter:
 
-If you have a question about using Jekyll, start a discussion on the [Jekyll Forum](https://talk.jekyllrb.com/) or [StackOverflow](https://stackoverflow.com/questions/tagged/jekyll). Other resources:
-
-- [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
-- [Setting up a Jekyll site with GitHub Pages](https://jekyllrb.com/docs/github-pages/)
-- [Configuring GitHub Metadata](https://github.com/jekyll/github-metadata/blob/master/docs/configuration.md#configuration) to work properly when developing locally and avoid `No GitHub API authentication could be found. Some fields may be missing or have incorrect data.` warnings.
+```yaml
+title: "..."
+date: 2026-12-01T10:00:00-05:00
+slug: some-title
+excerpt: "One or two sentences shown on the home page."
+categories: [go]          # go | distributed-systems | architecture
+tags: [go, concurrency]
+featured: true            # optional: show in the home page "Featured" row
+series: go-concurrency    # optional, with series_part: N and {% include series.html %}
+```

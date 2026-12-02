@@ -4,19 +4,51 @@ layout: default
 
 <div id="main" role="main">
   <div class="archive">
-    {%- if site.posts.size > 0 -%}
-    <div class="post-list">
-      {%- for post in site.posts -%}
-      <article class="post-item">
-        <h2 class="post-item-title">
-          <span class="post-date">{{ post.date | date: "%B %d, %Y" }}</span>
-          <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-        </h2>
-        <span class="post-excerpt">{{ post.excerpt | strip_html | truncate: 200 }}</span>
-        <a href="{{ post.url | relative_url }}" class="post-read-more">Read more →</a>
-      </article>
+
+    <section class="hero">
+      <img class="hero__photo" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name }}">
+      <div class="hero__text">
+        <h1 class="hero__name">{{ site.author.name }}</h1>
+        <p class="hero__role">Staff Software Engineer · Distributed Systems &amp; Backend Architecture</p>
+        <p class="hero__pitch">I design and scale distributed backend systems: consensus, concurrency, and high-throughput services. Here I write about the trade-offs behind building software that holds up in production.</p>
+        <div class="hero__links">
+          <a class="hero__btn hero__btn--primary" href="{{ '/resume/' | relative_url }}">Résumé</a>
+          <a class="hero__btn" href="{{ '/projects/' | relative_url }}">Projects</a>
+          <a class="hero__btn" href="https://www.linkedin.com/in/samarthjain29">LinkedIn</a>
+          <a class="hero__btn" href="https://github.com/{{ site.github_username }}">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    {%- assign featured = site.posts | where: "featured", true -%}
+    {%- if featured.size > 0 -%}
+    <h2 class="section-heading">Featured writing</h2>
+    <div class="featured-grid">
+      {%- for post in featured limit: 3 -%}
+      <a class="featured-card" href="{{ post.url | relative_url }}">
+        <span class="post-date">{{ post.date | date: "%b %Y" }}</span>
+        <span class="featured-card__title">{{ post.title | escape }}</span>
+        <span class="featured-card__excerpt">{{ post.excerpt | markdownify | strip_html | truncate: 140 }}</span>
+      </a>
       {%- endfor -%}
     </div>
     {%- endif -%}
+
+    <h2 class="section-heading">All posts</h2>
+    <div class="post-list">
+      {%- for post in site.posts -%}
+      <article class="post-item">
+        <h3 class="post-item-title">
+          <span class="post-date">{{ post.date | date: "%B %d, %Y" }}</span>
+          <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+        </h3>
+        <p class="post-excerpt">{{ post.excerpt | markdownify | strip_html | truncate: 220 }}</p>
+        {%- if post.tags.size > 0 -%}
+        <p class="post-tags">{% for t in post.tags limit: 4 %}<span>#{{ t }}</span>{% endfor %}</p>
+        {%- endif -%}
+      </article>
+      {%- endfor -%}
+    </div>
+
   </div>
 </div>

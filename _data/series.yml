@@ -3,3 +3,5 @@ go-concurrency:
   title: "Go Concurrency in Production"
 system-design-fundamentals:
   title: "System Design Fundamentals"
+backend-engineering-essentials:
+  title: "Backend Engineering Essentials"

@@ -1,7 +1,9 @@
 {%- if page.series -%}
 {%- assign series_posts = site.posts | where: "series", page.series | sort: "series_part" -%}
+{%- assign series_meta = site.data.series[page.series] -%}
+{%- if series_meta and series_meta.title -%}{%- assign series_title = series_meta.title -%}{%- else -%}{%- assign series_title = page.series | replace: "-", " " | capitalize -%}{%- endif -%}
 <aside class="series-box" aria-label="Series navigation">
-  <p class="series-box__title">Series: Go Concurrency in Production · Part {{ page.series_part }} of {{ series_posts.size }}</p>
+  <p class="series-box__title">Series: {{ series_title }} · Part {{ page.series_part }} of {{ series_posts.size }}</p>
   <ol class="series-box__list">
     {%- for p in series_posts -%}
     <li>{% if p.url == page.url %}<strong>{{ p.title }}</strong>{% else %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% endif %}</li>

@@ -1,0 +1,5 @@
+# Display names for post series. Keys match the `series:` value in post front matter.
+go-concurrency:
+  title: "Go Concurrency in Production"
+system-design-fundamentals:
+  title: "System Design Fundamentals"
